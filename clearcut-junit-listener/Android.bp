@@ -31,12 +31,11 @@ java_test_host {
     name: "TestClearcutJunitListener",
     team: "Android_Platform_Developer_Experience",
     srcs: ["src/test/java/**/*.java"],
-    java_resource_dirs: ["src/test/resources"],
     static_libs: [
         "ClearcutJunitListener",
-        "truth-1.4.0-prebuilt",
         "guava",
         "jsr305",
+        "truth",
     ],
     //test_options: {
     //    unit_test: false,
